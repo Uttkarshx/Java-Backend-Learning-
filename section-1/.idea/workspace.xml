@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8b11e819-25fc-46ed-85cf-62a9edf2b0d7" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/DemoCompactMainClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/uttkarshx/demo/DemoMainClass.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="13" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="SimpleSourceFile" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4999270468357604" />
+      <entry key="MS500" value="3.8481717782954337" />
+      <entry key="S2" value="11.669761404704403" />
+      <entry key="S5" value="24.502576080534496" />
+      <entry key="S10" value="41.38767282344813" />
+      <entry key="S30" value="71.35501336322918" />
+      <entry key="S60" value="85.62164809561801" />
+      <entry key="M2" value="97.73505289741037" />
+      <entry key="M5" value="113.87591604395215" />
+      <entry key="M10" value="126.5506960556607" />
+      <entry key="M15" value="138.15772797186116" />
+      <entry key="M30" value="171.1228795579089" />
+      <entry key="H1" value="210.99649457392417" />
+      <entry key="H2" value="244.92973268468967" />
+      <entry key="H4" value="270.71536295365667" />
+      <entry key="D1" value="304.59717458456316" />
+      <entry key="W1" value="312.58104279116367" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.516264948161817E-104" />
+      <entry key="S2" value="1.1096698181709962E-26" />
+      <entry key="S5" value="4.150281070510807E-11" />
+      <entry key="S10" value="6.442267512926068E-6" />
+      <entry key="S30" value="0.018613286632444992" />
+      <entry key="S60" value="0.1388875735327479" />
+      <entry key="M2" value="0.4191299883460032" />
+      <entry key="M5" value="0.9730721343733352" />
+      <entry key="M10" value="1.414399379081163" />
+      <entry key="M15" value="1.773111383109639" />
+      <entry key="M30" value="2.9065571334757836" />
+      <entry key="H1" value="4.493442693143914" />
+      <entry key="H2" value="5.897741746877097" />
+      <entry key="H4" value="6.8424535220779985" />
+      <entry key="D1" value="7.79031602897126" />
+      <entry key="W1" value="7.9696061108318705" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.448129544680682" />
+      <entry key="MS500" value="3.8234156664212837" />
+      <entry key="S2" value="11.649376004754286" />
+      <entry key="S5" value="24.484621110164387" />
+      <entry key="S10" value="41.37215909855009" />
+      <entry key="S30" value="71.35678816864758" />
+      <entry key="S60" value="85.71669022647987" />
+      <entry key="M2" value="98.08060327246416" />
+      <entry key="M5" value="114.77468686421678" />
+      <entry key="M10" value="127.91112656969389" />
+      <entry key="M15" value="139.88808089008552" />
+      <entry key="M30" value="174.0003426061665" />
+      <entry key="H1" value="215.4707804514897" />
+      <entry key="H2" value="250.81578297871852" />
+      <entry key="H4" value="277.55105286357326" />
+      <entry key="D1" value="312.3861303914796" />
+      <entry key="W1" value="320.5504461161883" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3El3wvNBF13TUbZindYA03UF62W" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.DemoCompactMainClass.executor&quot;: &quot;Debug&quot;,
+    &quot;Application.DemoMainClass.executor&quot;: &quot;Debug&quot;,
+    &quot;Maven.demo [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.demo [package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.demo [site].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.demo [test].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.demo [validate].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Application.DemoMainClass">
+    <configuration name="DemoCompactMainClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="UNNAMED_CLASS_CONFIGURATION" value="true" />
+      <option name="MAIN_CLASS_NAME" value="DemoCompactMainClass" />
+      <module name="demo" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DemoMainClass" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.uttkarshx.demo.DemoMainClass" />
+      <module name="demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.uttkarshx.demo.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.DemoMainClass" />
+        <item itemvalue="Application.DemoCompactMainClass" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8b11e819-25fc-46ed-85cf-62a9edf2b0d7" name="Changes" comment="" />
+      <created>1780739570548</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780739570548</updated>
+      <workItem from="1780739574590" duration="4029000" />
+      <workItem from="1780831032975" duration="2817000" />
+      <workItem from="1781115889903" duration="3678000" />
+      <workItem from="1781188367387" duration="5445000" />
+      <workItem from="1781296435964" duration="1206000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/uttkarshx/demo/DemoMainClass.java</url>
+          <line>20</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

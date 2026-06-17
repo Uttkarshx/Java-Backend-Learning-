@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7885a6b2-5d6d-41d5-82d2-dbd6ea6997b8" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/uttkarsh/ex1/beans/DemoMainClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/uttkarsh/ex1/beans/config/ProjectConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/uttkarsh/ex4/beans/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/uttkarsh/ex4/beans/Engine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/uttkarsh/ex4/beans/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/uttkarsh/ex5/beans/Cappucino.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/uttkarsh/ex5/beans/CoffeeShop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/uttkarsh/ex5/beans/Espresso.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/uttkarsh/ex5/beans/config/Example5.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/uttkarsh/ex5/beans/config/projectConfig.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="32" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="3.3344273687851065E-10" />
+      <entry key="MS500" value="0.03824508474218384" />
+      <entry key="S2" value="3.1998775109131494" />
+      <entry key="S5" value="11.04875986513171" />
+      <entry key="S10" value="22.21137172952145" />
+      <entry key="S30" value="46.44551331289071" />
+      <entry key="S60" value="66.40578611511754" />
+      <entry key="M2" value="91.62304361841831" />
+      <entry key="M5" value="127.4054958288804" />
+      <entry key="M10" value="161.6067772668967" />
+      <entry key="M15" value="186.39771797268577" />
+      <entry key="M30" value="232.68023064213108" />
+      <entry key="H1" value="285.5389346276904" />
+      <entry key="H2" value="368.89909836943167" />
+      <entry key="H4" value="507.97859269319196" />
+      <entry key="D1" value="1156.7111102432252" />
+      <entry key="W1" value="1490.800700816721" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000015471906" />
+      <entry key="S30" value="1.0018114064666523" />
+      <entry key="S60" value="1.061571820952025" />
+      <entry key="M2" value="1.3869700564514544" />
+      <entry key="M5" value="2.489693549320555" />
+      <entry key="M10" value="4.195766301278004" />
+      <entry key="M15" value="5.562846420228537" />
+      <entry key="M30" value="8.221387993976416" />
+      <entry key="H1" value="10.839930972792846" />
+      <entry key="H2" value="13.242720606475293" />
+      <entry key="H4" value="15.743583339113634" />
+      <entry key="D1" value="23.645174523685235" />
+      <entry key="W1" value="27.255677756810883" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="6.227540475981493E-10" />
+      <entry key="MS500" value="0.05014036068210095" />
+      <entry key="S2" value="3.505930144179882" />
+      <entry key="S5" value="11.655564836685862" />
+      <entry key="S10" value="22.983497607709783" />
+      <entry key="S30" value="47.35903260067222" />
+      <entry key="S60" value="67.39899610370708" />
+      <entry key="M2" value="92.92292390609455" />
+      <entry key="M5" value="129.80758520058234" />
+      <entry key="M10" value="165.7344952237353" />
+      <entry key="M15" value="191.9045500773313" />
+      <entry key="M30" value="240.86304920473577" />
+      <entry key="H1" value="296.3535208728446" />
+      <entry key="H2" value="382.125564826819" />
+      <entry key="H4" value="523.7119233949581" />
+      <entry key="D1" value="1180.3535428242346" />
+      <entry key="W1" value="1518.055922718752" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3F3GnCWWSsp2J2WMx02ZXIabJwU" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Example5.executor": "Debug",
+    "Application.Example_1.executor": "Debug",
+    "Application.Example_2.executor": "Debug",
+    "Application.Example_3.executor": "Debug",
+    "Application.Example_4.executor": "Debug",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/offcu/OneDrive/Desktop/Java Backend/Section 2/demo/src/main/java/com/uttkarsh/ex2/beans/beans",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "ml.llm.AcpAgentsConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\offcu\OneDrive\Desktop\Java Backend\Section 2\demo\src\main\java\com\uttkarsh\ex2\beans\beans" />
+      <recent name="C:\Users\offcu\OneDrive\Desktop\Java Backend\Section 2\demo\src\main\java\com\uttkarsh\ex2\beans" />
+      <recent name="C:\Users\offcu\OneDrive\Desktop\Java Backend\Section 2\demo\src\main\java\com\uttkarsh\ex1\beans" />
+      <recent name="C:\Users\offcu\OneDrive\Desktop\Java Backend\Section 2\demo\src\main\java\com\uttkarsh\ex1" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.uttkarsh.ex2.beans.beans.config" />
+      <recent name="com.uttkarsh.ex1.beans" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.Example5">
+    <configuration name="Example5" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.uttkarsh.ex5.beans.config.Example5" />
+      <module name="demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.uttkarsh.ex5.beans.config.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Example_1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.uttkarsh.ex1.beans.Example_1" />
+      <module name="demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.uttkarsh.ex1.beans.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Example_2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.uttkarsh.ex2.beans.Example_2" />
+      <module name="demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.uttkarsh.ex2.beans.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Example_3" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.uttkarsh.ex3.beans.Example_3" />
+      <module name="demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.uttkarsh.ex3.beans.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Example_4" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.uttkarsh.ex4.beans.Example_4" />
+      <module name="demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.uttkarsh.ex4.beans.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Example5" />
+        <item itemvalue="Application.Example_4" />
+        <item itemvalue="Application.Example_3" />
+        <item itemvalue="Application.Example_2" />
+        <item itemvalue="Application.Example_1" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="StructureViewState">
+    <option name="selectedTab" value="Logical" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7885a6b2-5d6d-41d5-82d2-dbd6ea6997b8" name="Changes" comment="" />
+      <created>1781296507125</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781296507125</updated>
+      <workItem from="1781296512197" duration="4428000" />
+      <workItem from="1781419764537" duration="12242000" />
+      <workItem from="1781502261782" duration="5186000" />
+      <workItem from="1781595721861" duration="580000" />
+      <workItem from="1781675101715" duration="4454000" />
+      <workItem from="1781679707439" duration="300000" />
+      <workItem from="1781680027805" duration="4277000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/uttkarsh/ex1/beans/Example_1.java</url>
+          <line>5</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/uttkarsh/ex4/beans/config/ProjectConfig.java</url>
+          <line>8</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
